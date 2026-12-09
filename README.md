@@ -15,6 +15,16 @@ The main goal is to identify business trends, understand profitability challenge
 - **DAX:** Calculated measures and KPI development.
 - **Microsoft Excel:** Source dataset.
 
+## Power BI Dashboard Preview
+
+### 1. Sales & Profit Overview
+![Sales & Profit Overview](Screenshots/Sales%20%26%20Profit%20Overview.png)
+
+### 2. Discount & Profitability Analysis
+![Discount & Profitability Analysis](Screenshots/Discount%20%26%20Profitability%20Analysis.png)
+
+### 3. Product & Sub-Category Analysis
+![Product & Sub-Category Analysis](Screenshots/Product%20%26%20Sub-Category%20Analysis.png)
 ## Repository Structure
 
 ```text
